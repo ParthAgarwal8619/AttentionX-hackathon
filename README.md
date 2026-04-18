@@ -2,7 +2,7 @@
 
 > **AttentionX Hackathon Submission — UnsaidTalks Education**
 
-[![Live Demo](https://img.shields.io/badge/🔴%20Live%20Demo-Click%20Here-FF4D6D?style=for-the-badge)](YOUR_DEPLOYED_LINK_HERE)
+[![Live Demo](https://img.shields.io/badge/🔴%20Live%20Demo-Click%20Here-FF4D6D?style=for-the-badge)](https://relaxed-kashata-419aac.netlify.app/)
 [![Demo Video](https://img.shields.io/badge/🎬%20Demo%20Video-Google%20Drive-7C3AED?style=for-the-badge)](YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
 
 ---
@@ -21,7 +21,7 @@ Mentors, educators, and creators produce hours of high-value content — but mod
 
 ## 🚀 Live Demo
 
-**👉 [Try AttentionX Live](YOUR_DEPLOYED_LINK_HERE)**
+**👉 [Try AttentionX Live](https://relaxed-kashata-419aac.netlify.app/)**
 
 1. Upload a video file OR paste a YouTube URL OR paste a transcript
 2. Configure clip settings (duration, platform, number of clips)
